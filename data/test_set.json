@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "T001",
+    "query": "Can u assist with traditional indian breakfast options?",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T002",
+    "query": "Room service order from 2 hours ago still hasn't arrived Urgent",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T003",
+    "query": "Tried this on website but didn't work: Yoga session in the morning - individual or group classes?. Can you help directly?",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T004",
+    "query": "Good morning! Weather forecast shows rain this afternoon. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T005",
+    "query": "Um, achha after confirming kids\u2019 painting class, ask to book trampoline time. ... actually, scratch that",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T006",
+    "query": "Emergency situation: Please clean room 823 - we'll be out till evening - this is time-sensitive!",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T007",
+    "query": "Need help with wake-up call for 6:30 am tomorrow please",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T008",
+    "query": "I see you have meetings scheduled today. I can suggest some great local experiences Please help.",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T009",
+    "query": "Booked spa appointment but they say no record of it, then update me on expected resolution time, urgent please bhai",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T010",
+    "query": "Two problems: first, room 1204 needs extra towels and dental kit please, and second, can someone bring iron and board to my room?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T011",
+    "query": "OMG sorted tell a heartfelt story about how the spa day saved their mental health and ask for therapist\u2019s contact. ... wait, sorry, I meant, the kids are going crazy lol",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T012",
+    "query": "ask about kids activities like magic shows or art classes., long story \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T013",
+    "query": "booking multiple rooms with different bed configurations and request vegetarian meals for some attendees.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T014",
+    "query": "Tried this on hotel app but didn't work: Multiple trips planned - is there daily taxi package available?. Can you help directly?",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T015",
+    "query": "Book cab to IGI airport for 6 AM departure tomorrow",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T016",
+    "query": "share concerns about late night arrival and ask for a quiet room on a high floor away from elevators. ... actually, scratch that",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T017",
+    "query": "inquire about contacting a celebrity stylist at short notice.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T018",
+    "query": "Lol ask about the best sea-view rooms for their anniversary stay. ... wait, sorry, I meant",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T019",
+    "query": "Um, ek minute ask for cleaning the kids\u2019 room, more towels, and ordering sandwiches for everyone., long story \ud83d\ude05",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T020",
+    "query": "OMG sorted write that directions to ATM were wrong and they got lost. ... wait, sorry, I meant \u2728",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T021",
+    "query": "Want to try authentic Dehi street food - can you arrange?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T022",
+    "query": "My room feels cold, can I get an extra blanket? kya",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T023",
+    "query": "check if souvenirs bought from gift shop are added to the bill and schedule cab., if that\u2019s possible",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T024",
+    "query": "Want to try your Italian place - any availability this weekend?, also suggest good local restaurants nearby, much appreciated",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T025",
+    "query": "Room service order from 2 hours ago still hasn't arrived",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T026",
+    "query": "Two problems: first, called reception 3 times but no one answered, and second, housekeeping missed my room again today",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T027",
+    "query": "ek minute state that housekeeping never came despite requests and ask to speak to a manager.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T028",
+    "query": "ek minute ask for fresh towels and a kettle for making tea.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T029",
+    "query": "Hi, please clean room 823 - we'll be out till evening, also need iron and board sent up, thanks!",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T030",
+    "query": "Can my colleague check in on my behalf with authorization letter?, then confirm all bills are settled, urgent please",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T031",
+    "query": "Tried this on previous request but didn't work: Airport pickup got cancelled - emergency alternate transport needed. Can you help directly?",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T032",
+    "query": "I see you have meetings scheduled today. shall I reschedule your bookings accordingly?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T033",
+    "query": "Book couple's spa package for me and my wife, also suggest good local restaurants nearby, thanks!",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T034",
+    "query": "Bit frustrated with the situation, the booking confirmation shows wrong phone number, please update it so need quick assistance",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T035",
+    "query": "Priest needed for small puja ceremony in room, also send maintenance to inspect everything properly, much appreciated",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T036",
+    "query": "theek hai request a hands-on pottery workshop led by a local artisan at short notice. ... actually, scratch that",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T037",
+    "query": "Tried this on previous request but didn't work: Craving good biryani - what do you recommend?. Can you help directly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T038",
+    "query": "Emergency situation: Auto-rickshaw to CP - could you arrange or should I get one outside? - this is time-sensitive!",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T039",
+    "query": "respond to an offer for pre-ordering Jain meals for the family.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T040",
+    "query": "ek minute confirm the earlier request for a babysitter and ask about stroller availability.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T041",
+    "query": "So, I was just wondering yaar worry about grandparents standing in line and ask for seated check-in area.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T042",
+    "query": "Bit frustrated with the situation, first time in delhi - what's a good day plan for tomorrow? and could use support",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T043",
+    "query": "request an iron and additional hangers to be sent up.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T044",
+    "query": "vibe ask if they can leave a time capsule with their memories at the hotel. ... actually, scratch that",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T045",
+    "query": "Hello, agree to the spa reminding them of their pre-booked aromatherapy session. ... actually, scratch that",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T046",
+    "query": "Hello, accept the hotel\u2019s offer to upgrade the mehendi area lighting. ... actually, scratch that",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T047",
+    "query": "Um, ek minut wrte with typs about kidz magk show and art clss.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T048",
+    "query": "So, I was just wondering thank the staff for proactively setting up a kids play area and ask for coloring books., long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T049",
+    "query": "Tried this on third-party booking site but didn't work: Want to try authentic Delhi street food - can you arrange?. Can you help directly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T050",
+    "query": "sorted accept the offered umbrella delivery to the room before they head out. ... um, let me rephrase \ud83d\ude2d",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T051",
+    "query": "URGENT ask to arrange makeup artist retouch and fix the AC that suddenly stopped. ... wait, sorry, I meant, if that\u2019s possible",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T052",
+    "query": "Hello, angrily note that the promised bridal suite is suddenly unavailable.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T053",
+    "query": "Hey, sorry to bother you but request an impromptu puppet show to entertain the kids during a rainy day. ... wait, sorry, I meant",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T054",
+    "query": "Hi, emergency situation: business trip but free weekend - recommend 2-day getaway from delhi - this is time-sensitive!",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T055",
+    "query": "Hello, share concerns about quality of photographers and request sample portfolios. ... actually, scratch that",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T056",
+    "query": "Urgent request - Quick question - early check-in request for today",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T057",
+    "query": "Lol vibe express frustration about the website crashing while selecting a room view., if that\u2019s possible",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T058",
+    "query": "ask if it\u2019s possible to get a treadmill installed in his suite for private workouts.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T059",
+    "query": "describe being exhausted from sightseeing and ask for a bubble bath with rose petals.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T060",
+    "query": "Book cab to IGI airport for 6 AM departure tomorrow, then book spa appointment for evening, much appreciated",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T061",
+    "query": "Can someone bring iron and board to my room?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T062",
+    "query": "URGENT stress about the florists being late and ask concierge to supervise them personally. ... actually, scratch that",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T063",
+    "query": "ask for cleaning the kids\u2019 room, more towels, and ordering sandwiches for everyone. ... actually, scratch that",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T064",
+    "query": "Hi, two problems: first, can someone bring iron and board to my room?, and second, need adapter for us plug - do you have one?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T065",
+    "query": "Hey, sorry to bother you but ji express anger that their feedback was ignored and no one called back.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T066",
+    "query": "misspell words when asking to confrim mehndi artis availability. ... actually, scratch that",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T067",
+    "query": "Heyy! vibe request to fix the leaking shower, send more towels, and book a dance class.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T068",
+    "query": "Hello, angrily note that the promised bridal suite is suddenly unavailable., long story \ud83d\ude05",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T069",
+    "query": "Just to confirm, inquire if a biometric check-in can be arranged for privacy reasons. ... actually, scratch that, if that\u2019s possible",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T070",
+    "query": "It's Eid season. I can suggest some great local experiences",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T071",
+    "query": "Sara, happy anniversary! i noticed it's your special day. i can suggest some great local experiences",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T072",
+    "query": "Happy anniversary! I noticed it's your special day. would you be interested in our special celebration package? - urgent!",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T073",
+    "query": "sorted wonder if a drone can deliver their room keys as a fun arrival gimmick. ... actually, scratch that, the kids are going crazy lol",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T074",
+    "query": "Heritage walk in Old Delhi with English speaking guide, also suggest good local restaurants nearby, much appreciated",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T075",
+    "query": "This is quite urgent, kids friendly restaurant recommendation with high chairs? and could use support",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T076",
+    "query": "Really excited about this, payment by corporate card - need detailed gst invoice so need quick assistance",
+    "ground_truth_intent": "process_checkout",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T077",
+    "query": "respond to the hotel arranging a backup generator for evening functions due to rain forecast. ... um, let me rephrase",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T078",
+    "query": "So, I was just wondering bas thank the staff for proactively setting up a kids play area and ask for coloring books., long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T079",
+    "query": "Emergency situation: Need diabetic-friendly meal options - can kitchen prepare? - this is time-sensitive! - urgent!",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T080",
+    "query": "URGENT order in-room breakfast for the wedding party at 7 am. ... um, let me rephrase, the kids are going crazy lol",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T081",
+    "query": "URGENT ask where to find a sewing kit for an emergency stitch.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T082",
+    "query": "Can my colleague check in on my behalf with authorization letter? Urgent",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T083",
+    "query": "I see your flight was delayed by 2 hours. shall I reschedule your bookings accordingly?",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T084",
+    "query": "ask for a humidifier, specific medicine from pharmacy, and board games for kids.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T085",
+    "query": "book a small meeting room with a projector for a specific date and time.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T086",
+    "query": "Tried this on website but didn't work: Gym timings and do I need to pre-book equipment?. Can you help directly?",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T087",
+    "query": "Craving good biryani - what do you recommend?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T088",
+    "query": "Emergency situation: Business trip but free weekend - recommend 2-day getaway from Delhi - this is time-sensitive!",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T089",
+    "query": "It's Christmas season. I can suggest some great local experiences",
+    "ground_truth_intent": "manage_loyalty",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T090",
+    "query": "Just to confirm, after booking rooms, ask also to reserve a boardroom for a follow-up meeting., the kids are going crazy lol",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T091",
+    "query": "Having a busy day, arranging small ganesh puja in room - need guidance on hotel policy - can you help?",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T092",
+    "query": "agree to the hotel offering to print his boarding pass automatically. ... um, let me rephrase",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T093",
+    "query": "Two problems: first, need to extend my stay by 2 more days, what's the process?, and second, my company changed the dates, can we shift the booking to next week?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T094",
+    "query": "Super happy with service so far, ac in room 712 not cooling properly - very uncomfortable - can you help? yaar",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T095",
+    "query": "Been waiting for this all day, auto-rickshaw to cp - could you arrange or should i get one outside? - can you help?",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T096",
+    "query": "Much appreciated - Need help with ayurvedic spa treatments available?",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T097",
+    "query": "Visiting during Ramadan - mosque nearby for evening prayers?, and please check if other rooms have same issue, thanks!",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T098",
+    "query": "Hi Sara, Think I forgot sunglasses in hotel restaurant yesterday",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T099",
+    "query": "accept the offered umbrella delivery to the room before they head out. ... actually, scratch that \ud83d\udc95",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T100",
+    "query": "furiously point out the wrong color flowers delivered for the ceremony.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T101",
+    "query": "URGENT accept the hotel\u2019s offer to upgrade the mehendi area lighting. ... um, let me rephrase",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T102",
+    "query": "complain that the Wi-Fi drops during important calls and request a dedicated hotspot., if that\u2019s possible",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T103",
+    "query": "So, I was just wondering appreciate the staff for proactively scheduling a doctor visit for grandmother.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T104",
+    "query": "Hi, good morning! weather forecast shows rain this afternoon. would you be interested in our special celebration package?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T105",
+    "query": "request express checkout and a printed invoice for expenses., long story \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T106",
+    "query": "Booked spa appointment but they say no record of it",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T107",
+    "query": "Emergency situation: Laundry service - need 3 shirts pressed for tomorrow's meeting - this is time-sensitive!",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T108",
+    "query": "Emergency situation: Want to try authentic Delhi street food - can you arrange? - this is time-sensitive!",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T109",
+    "query": "I hope this finds you well. book a small meeting room with a projector for a specific date and time., if that\u2019s possible",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T110",
+    "query": "Lol accept the offered umbrella delivery to the room before they head out., long story \ud83d\ude05 \ud83d\udc95",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T111",
+    "query": "Need to extend my stay by 2 more days, what's the process?, and also book airport pickup for 6 AM, urgent please",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T112",
+    "query": "What's your chef's special tonight?, and bring extra towels too, thanks!",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T113",
+    "query": "Two problems: first, first time in delhi - what's a good day plan for tomorrow?, and second, business trip but free weekend - recommend 2-day getaway from delhi",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T114",
+    "query": "Need help with anniversary surprise planning help",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T115",
+    "query": "Just to confirm, reply to the hotel about using self checkout via app. ... wait, sorry, I meant",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T116",
+    "query": "ek minute request extra blankets for the kids who feel cold at night.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T117",
+    "query": "Good morning! Weather forecast shows rain this afternoon. shall I reschedule your bookings accordingly?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T118",
+    "query": "URGENT EXPRESS DISAPPOINTMENT OVER VENDOR MISHAP AND SEEK REIMBURSEMENT DISCUSSION. ... WAIT, SORRY, I MEANT, IF THAT\u2019S POSSIBLE",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T119",
+    "query": "share concerns about late night arrival and ask for a quiet room on a high floor away from elevators., the kids are going crazy lol",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T120",
+    "query": "Please clean room 823 - we'll be out till evening, and bring extra towels too, thanks!",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T121",
+    "query": "report that the wake-up call never came and he nearly missed his meeting.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T122",
+    "query": "I see you have meetings scheduled today. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T123",
+    "query": "Tried this on third-party booking site but didn't work: Order 2 club sandwiches and masala chai to room 507. Can you help directly? - urgent!",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T124",
+    "query": "I'm really tired from travel, want to try authentic delhi street food - can you arrange? - would really appreciate help",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T125",
+    "query": "Hi, my company changed the dates, can we shift the bokking to next week?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T126",
+    "query": "Need help with shopping mall directions from hotel",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T127",
+    "query": "Quick question - Porter service available for heavy luggage?",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T128",
+    "query": "ask for feedback forms for all wedding guests., if that\u2019s possible",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T129",
+    "query": "Hello, acknowledge the hotel\u2019s follow-up about storing leftover decor., long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T130",
+    "query": "Heyy! look for suggestions on a sunset yacht cruise.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T131",
+    "query": "I'm really tired from travel, priest wanted for small puja ceremony in room - can you help?",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T132",
+    "query": "say the staff ignored their request for extra blankets repeatedly.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T133",
+    "query": "ask about the nearest chemist for a quick purchase., the kids are going crazy lol",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T134",
+    "query": "inquire if a biometric check-in can be arranged for privacy reasons.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T135",
+    "query": "So, I was just wondering confirm the earlier request for a babysitter and ask about stroller availability.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T136",
+    "query": "It's Eid season. shall I reschedule your bookings accordingly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T137",
+    "query": "Order 2 club sandwiches and masala chai to room 507, plus arrange laundry pickup tomorrow, much appreciated",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T138",
+    "query": "Emergency situation: Towels need changing and room needs fresh linens - this is time-sensitive! yaar",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T139",
+    "query": "Just to confirm, accept the hotel\u2019s suggestion of arranging a light dinner after a late flight. ... actually, scratch that, long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T140",
+    "query": "Um, request wheelchair for grandmother, a stroller for baby, and ensure the father\u2019s medication is stored properly. ... wait, sorry, I meant, if that\u2019s possible",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T141",
+    "query": "ask for fresh towels and a kettle for making tea., the kids are going crazy lol",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T142",
+    "query": "Hi, emergency situation: room keycard stopped working - stuck outside our room - this is time-sensitive!",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T143",
+    "query": "Just to confirm, ask if it\u2019s possible to get a treadmill installed in his suite for private workouts.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T144",
+    "query": "Two problems: first, what's your chef's special tonight?, and second, order 2 club sandwiches and masala chai to room 507",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T145",
+    "query": "ask to combine check-in, meeting schedule, and quick lunch in one seamless process. ... actually, scratch that",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T146",
+    "query": "URGENT inquire about premium decorations upgrade package for banquet hall.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T147",
+    "query": "Just to confirm, first thank for the stay then ask to join corporate loyalty program and schedule next booking.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T148",
+    "query": "request express checkout and a printed invoice for expenses.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T149",
+    "query": "Hi, room 1204 needs extra towels and dental kit please",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T150",
+    "query": "angrily note that the laundry service has lost his shirt and needs resolution.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T151",
+    "query": "URGENT reply to the concierge\u2019s message about finalizing the sangeet decor details. ... actually, scratch that",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T152",
+    "query": "react to a promotion for a romantic beach picnic.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T153",
+    "query": "Been waiting for this all day, same day agra trip by car - is it worth it? - can you help?",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T154",
+    "query": "aesthetic ask if they can rent a luxury sports car for a day trip. ... wait, sorry, I meant",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T155",
+    "query": "Been waiting for this all day, room keycard stopped working - stuck outside my room and could use support",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T156",
+    "query": "Book table for 4 at rooftop restaurant for 8 PM tonight, then book spa appointment for evening, thanks!",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T157",
+    "query": "Missing one pair of shoes from room - please look for them",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T158",
+    "query": "Emergency situation: My company changed the dates, can we shift the booking to next week? - this is time-sensitive!",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T159",
+    "query": "I hope this finds you well. after ordering dinner, ask to print some documents and set up video conferencing in the room. ... wait, sorry, I meant",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T160",
+    "query": "Just to confirm, angrily note that the laundry service has lost his shirt and needs resolution. ... um, let me rephrase",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T161",
+    "query": "Hello, inquire about premium decorations upgrade package for banquet hall. ... um, let me rephrase",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T162",
+    "query": "Heyy! after valet parking, ask directions to the infinity pool.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T163",
+    "query": "Restaurant bill shows wrong items - want clarification Dhanyawad",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T164",
+    "query": "Tried this on previous request but didn't work: My company changed the dates, can we shift the booking to next week?. Can you help directly?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T165",
+    "query": "Heritage walk in Old Delhi with English speaking guide, also suggest good local restaurants nearby, urgent please ji",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T166",
+    "query": "Want to try authentic Delhi street food - can you arrange?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T167",
+    "query": "Heyy! sorted ask about the best sea-view rooms for their anniversary stay. \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T168",
+    "query": "Tried this on previous request but didn't work: Towels need changing and room needs fresh linens. Can you help directly?",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T169",
+    "query": "I hope this finds you well. after booking rooms, ask also to reserve a boardroom for a follow-up meeting.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T170",
+    "query": "ask for cocktail glasses and check if the DJ is set up for tonight. \ud83d\ude05",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T171",
+    "query": "Craving good biryani - what do you recommend?, also need iron and board sent up, thanks!",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T172",
+    "query": "Hello, reply to the concierge\u2019s message about finalizing the sangeet decor details., the kids are going crazy lol",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T173",
+    "query": "Hi, i see you have meetings scheduled today. shall i reschedule your bookings accordingly?",
+    "ground_truth_intent": "provide_feedback",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T174",
+    "query": "It's Karva Chauth season. would you be interested in our special celebration package? kyun",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T175",
+    "query": "Two problems: first, missed housekeeping this morning - when can they come?, and second, towels need changing and room needs fresh linens",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T176",
+    "query": "Just to confirm, report that AC is not cooling and lights are flickering; also request immediate maintenance., long story \ud83d\ude05",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T177",
+    "query": "I hope this finds you well. complain that post-stay email never arrived with his folio attached.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T178",
+    "query": "Hello, request assistance with visa letters for overseas guests and schedule makeup artist trials. ... actually, scratch that",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T179",
+    "query": "respond to the hotel asking if he needs an express check-in service upon arrival.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T180",
+    "query": "book a slot at the gym and ask for a protein shake afterwards.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T181",
+    "query": "Happy anniversary! I noticed it's your special day. would you like me to arrange indoor activities instead? - urgent!",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T182",
+    "query": "Emergency situation: Planning surprise for wife's birthday, need romantic dinner + photographer - this is time-sensitive!",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T183",
+    "query": "Craving good biryani - what do you recommend?, also need iron and board sent up, much appreciated",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T184",
+    "query": "Priest needed for small puja ceremony in room Please",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T185",
+    "query": "share how their children still talk about the puppet show and ask to book again next holiday. ... um, let me rephrase, if that\u2019s possible",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T186",
+    "query": "Want to do Old Delhi food walk - can you arrange a guide?",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T187",
+    "query": "confirm flower delivery to the mandap and inquire about henna artist arrival time.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T188",
+    "query": "I'm really tired from travel, restaurant bill shows wrong items - need clarification - would really appreciate help",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T189",
+    "query": "URGENT angrily note that the promised bridal suite is suddenly unavailable.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T190",
+    "query": "My compan changed the dates, can we shift the booking to next week?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T191",
+    "query": "respond to the hotel asking if he needs an express check-in service upon arrival. ... wait, sorry, I meant",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T192",
+    "query": "Traveling with elderly parents - suggest accessible places nearby",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T193",
+    "query": "ASK IF THE HOTEL CAN ARRANGE A SUNRISE MANDAP ON THE BEACH FOR HALDI CEREMONY.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T194",
+    "query": "complain that the checkout took too long and he missed his ride., long story \ud83d\ude05",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T195",
+    "query": "I hope this finds you well. booking multiple rooms with different bed configurations and request vegetarian meals for some attendees., long story \ud83d\ude05",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T196",
+    "query": "Need help with concierge service - need local resturant recommendations",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T197",
+    "query": "esthetic write wth mistakes about luksury car rentl and shampoo., the kids are ging crzy lol \ud83d\ude2d",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T198",
+    "query": "I see your flight was delayed by 2 hours. would you be interested in our special celebration package? Please help.",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T199",
+    "query": "Need adapter for US plug - do you have one?, and bring extra towels too, urgent please",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T200",
+    "query": "URGENT stress about the florists being late and ask concierge to supervise them personally., long story \ud83d\ude05",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T201",
+    "query": "Emergency situation: Want to try your Italian place - any availability this weekend? - this is time-sensitive!",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T202",
+    "query": "Hi, two problems: first, yoga session in the morning - individual or group classes?, and second, book couple's spa package for me and my wife",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T203",
+    "query": "Having a busy day, email bill to corporate account for reimbursement - please sort this out",
+    "ground_truth_intent": "process_checkout",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T204",
+    "query": "Left my iPhone charger in room 309 - can you check?, then email receipt to corporate account, urgent please",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T205",
+    "query": "Um, respond to an offer for pre-ordering Jain meals for the family.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T206",
+    "query": "Luggage has fragile items - special handling wanted, also book taxi for airport transfer, thanks!",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T207",
+    "query": "Book table for 4 at rooftop restaurant for 8 PM tonight No rush",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T208",
+    "query": "Heyy! agree to the surprise romantic dinner suggestion with a musician., long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T209",
+    "query": "I see you have meetings scheduled today. would you like me to arrange indoor activities instead? Please help.",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T210",
+    "query": "after ordering dinner, ask to print some documents and set up video conferencing in the room.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T211",
+    "query": "consider booking a city tour for free afternoon between meetings. ... wait, sorry, I meant",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T212",
+    "query": "consider booking a city tour for free afternoon between meetings., long story \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T213",
+    "query": "Hi, emergency situation: want to try authentic delhi street food - can you arrange? - this is time-sensitive!",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T214",
+    "query": "Please clean room 823 - we'll be out till evening, plus arrange laundry pickup tomorrow, urgent please",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T215",
+    "query": "thank the staff for proactively setting up a kids play area and ask for coloring books., if that\u2019s possible",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T216",
+    "query": "Good morning! Weather forecast shows rain this afternoon. would you be interested in our special celebration package?",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T217",
+    "query": "respond to the spa\u2019s recommendation of a quick foot massage to relieve stress. ... um, let me rephrase",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T218",
+    "query": "Listen, Left our iPhone charger in room 309 - can you check?",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T219",
+    "query": "agree to the hotel offering to print his boarding pass automatically.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T220",
+    "query": "I'm really tired from travel, golden triangle tour for 3 days - family of 4 - would really appreciate help",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T221",
+    "query": "Emergency situation: Can you book restaurant table for anniversary dinner in advance? - this is time-sensitive!",
+    "ground_truth_intent": "prebook_service",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T222",
+    "query": "Hey, sorry to bother you but achha reply to a thank you message and ask about early bird discounts for next year.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T223",
+    "query": "Hey, sorry to bother you but ji request an impromptu puppet show to entertain the kids during a rainy day. ... actually, scratch that",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T224",
+    "query": "Planning surprise for wife's birthday, need romantic dinner + photographer",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T225",
+    "query": "URGENT inquire about premium decorations upgrade package for banquet hall. ... wait, sorry, I meant",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T226",
+    "query": "Hi, emergency situation: bathroom tap is leaking and making noise all night - this is time-sensitive!",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T227",
+    "query": "share concerns about late night arrival and ask for a quiet room on a high floor away from elevators. ... um, let me rephrase",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T228",
+    "query": "Bit frustrated with the situation, bathroom tap is leaking and making noise all night - can you help?",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T229",
+    "query": "INQUIRE ABOUT BOOKING AN ENTIRE FLOOR FOR PRIVACY AND CUSTOMIZING ELEVATOR ACCESS. ... UM, LET ME REPHRASE",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T230",
+    "query": "Just to confirm, agree to the hotel offering to print his boarding pass automatically.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T231",
+    "query": "Sara, emergency situation: please clean room 823 - we'll be out till evening - this is time-sensitive!",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T232",
+    "query": "I hope this finds you well. respond to an offer for a pressing service while he\u2019s in a meeting., if that\u2019s possible",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T233",
+    "query": "Two problems: first, gym timings and do i need to pre-book equipment?, and second, book couple's spa package for me and my wife sir",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T234",
+    "query": "ask to have his folio ready and confirm his room number at check-in., if that\u2019s possible",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T235",
+    "query": "complain that the Wi-Fi drops during important calls and request a dedicated hotspot. ... actually, scratch that",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T236",
+    "query": "Two problems: first, wifi password not working on my laptop, and second, bathroom tap is leaking and making noise all night",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T237",
+    "query": "Just to confirm, complain that the Wi-Fi drops during important calls and request a dedicated hotspot. ... wait, sorry, I meant",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T238",
+    "query": "Can you change our room preference from smoking to non-smoking?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T239",
+    "query": "URGENT EMPHASIZE THAT THE BRIDAL SUITE MUST BE FREE OF CLUTTER AND DECORATED EXACTLY AS PREVIOUSLY DISCUSSED., IF THAT\u2019S POSSIBLE",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T240",
+    "query": "Two problems: first, order 2 club sandwiches and masala chai to room 507, and second, need diabetic-friendly meal options - can kitchen prepare?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T241",
+    "query": "Tried this on hotel app but didn't work: Want to do Old Delhi food walk - could you arrange a guide?. Can you help directly?",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T242",
+    "query": "ask to arrange makeup artist retouch and fix the AC that suddenly stopped.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T243",
+    "query": "Hi, two problems: first, room 1204 needs extra towels and dental kit please, and second, need adapter for us plug - do you have one?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T244",
+    "query": "theek hai thank the concierge for suggesting a family-friendly elephant safari and ask about timings.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T245",
+    "query": "Need halal food throughout stay - what are the options?",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T246",
+    "query": "This is quite urgent, what's your chef's special tonight? - can you help?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T247",
+    "query": "ask to reserve a cabana, order champagne, and get a personal photographer. \ud83d\ude09",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T248",
+    "query": "TV remote not working and can't change channels, also send maintenance to inspect everything properly, thanks!",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T249",
+    "query": "react to a promotion for a romantic beach picnic., long story \ud83d\ude05 \ud83d\ude09",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T250",
+    "query": "Quick request: i see your flight was delayed by 2 hours. would you be interested in our special celebration package?",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T251",
+    "query": "Um, ji request adjoining rooms and mention kids' ages for early check-in., the kids are going crazy lol",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T252",
+    "query": "Traditional henna artist for mehendi ceremony tonight?, then update me on expected resolution time, thanks! bohot",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T253",
+    "query": "ask for cocktail glasses and check if the DJ is set up for tonight. \ud83d\ude09",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T254",
+    "query": "Been waiting for this all day, first time in delhi - what's a good day plan for tomorrow? so need quick assistance",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T255",
+    "query": "Much appreciated - Can you assist with internet speed very slow - can you check?",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T256",
+    "query": "My company changed the dates, can we shift the booking to next week?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T257",
+    "query": "Emergency situation: Same day Agra trip by car - is it worth it? - this is time-sensitive!",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T258",
+    "query": "Lol reply to a message about special decorations in the lobby for their welcome. \ud83d\ude2d",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T259",
+    "query": "Two problems: first, planning surprise for wife's birthday, need romantic dinner + photographer, and second, want to do old delhi food walk - can you arrange a guide?",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T260",
+    "query": "Good morning! Weather forecast shows rain this afternoon. let me arrange appropriate services for your needs",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T261",
+    "query": "Emergency situation: Pre-book airport pickup for tomorrow 6 AM flight - this is time-sensitive! - urgent!",
+    "ground_truth_intent": "prebook_service",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T262",
+    "query": "Actually, Kids friendly restaurant recommendation with high chairs?",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T263",
+    "query": "after booking rooms, ask also to reserve a boardroom for a follow-up meeting., the kids are going crazy lol",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T264",
+    "query": "vibe accept a surprise dessert tasting menu at the rooftop after dinner.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T265",
+    "query": "Staff member Raj was very helpful - recognition for good service, and update my loyalty account points, much appreciated",
+    "ground_truth_intent": "provide_feedback",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T266",
+    "query": "OMG vibe thank, then ask if points from stay have been credited correctly. ... um, let me rephrase, long story \ud83d\ude05 \u2728",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T267",
+    "query": "I hope this finds you well. request an iron and additional hangers to be sent up., if that\u2019s possible",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T268",
+    "query": "Jewelry missing from room - might be in bathroom drawer Please",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T269",
+    "query": "complain about the reservation system glitch causing double booking.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T270",
+    "query": "agree to the spa reminding them of their pre-booked aromatherapy session. ... wait, sorry, I meant",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T271",
+    "query": "Need adapter for US plug - do you have one?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T272",
+    "query": "MG sorted typ-laden request about arangng srpirse bth tub decor and spa slt. \ud83d\ude09",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T273",
+    "query": "ask to have his folio ready and confirm his room number at check-in., the kids are going crazy lol",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T274",
+    "query": "accept a surprise dessert tasting menu at the rooftop after dinner. ... um, let me rephrase",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T275",
+    "query": "Urgent request - Hi Sara, baby cot arrangement in room",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T276",
+    "query": "Need diabetic-friendly meal options - can kitchen prepare?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T277",
+    "query": "inquire about booking an entire floor for privacy and customizing elevator access.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T278",
+    "query": "STRESS ABOUT THE FLORISTS BEING LATE AND ASK CONCIERGE TO SUPERVISE THEM PERSONALLY.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T279",
+    "query": "Hi, tried this on previous request but didn't work: my company changed the dates, can we shift the booking to next week?. can you help directly?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T280",
+    "query": "share discomfort about the bed\u2019s firmness and ask for a topper. \ud83d\ude09",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T281",
+    "query": "agree to the surprise romantic dinner suggestion with a musician. ... actually, scratch that \ud83d\ude2d",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T282",
+    "query": "Um, ask for fresh towels and a kettle for making tea. ... actually, scratch that",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T283",
+    "query": "aesthetic ask if they can get a private shopping consultant for designer boutiques.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T284",
+    "query": "Happy anniversary! I noticed it's your special day. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T285",
+    "query": "accept the hotel\u2019s suggestion of arranging a light dinner after a late flight. ... um, let me rephrase, long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T286",
+    "query": "Lol inquire about a private balcony with unobstructed sunset views and if they can bring their pet dog. ... um, let me rephrase \u2728",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T287",
+    "query": "Need adapter for US plug - do you have one?, plus arrange laundry pickup tomorrow, urgent please",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T288",
+    "query": "Hi, room has strong perfume smell - want air freshener",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T289",
+    "query": "Happy anniversary! I noticed it's your special day. let me arrange appropriate services for your needs Please help.",
+    "ground_truth_intent": "provide_feedback",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T290",
+    "query": "ji tell a story about the toddler spilling juice and request immediate cleanup plus extra napkins. ... actually, scratch that",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T291",
+    "query": "Tried this on third-party booking site but didn't work: Can someone bring iron and board to my room?. Can you help directly?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T292",
+    "query": "Tried this on third-party booking site but didn't work: Need diabetic-friendly meal options - can kitchen prepare?. Can you help directly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T293",
+    "query": "URGENT stress about the florists being late and ask concierge to supervise them personally.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T294",
+    "query": "vibe reply to a message about special decorations in the lobby for their welcome. ... actually, scratch that \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T295",
+    "query": "Bit frustrated with the situation, left one bag in taxi - hotel can store others while i retrieve it? and could use support",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T296",
+    "query": "express worries about elderly parents needing wheelchair-accessible rooms., if that\u2019s possible",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T297",
+    "query": "Just to confirm, ask if the hotel can help ship his forgotten international adapters to his Tokyo office. ... um, let me rephrase, long story \ud83d\ude05",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T298",
+    "query": "I hope this finds you well. respond to an offer for a pressing service while he\u2019s in a meeting. ... actually, scratch that",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T299",
+    "query": "yaar ask for extra pillows and also remind about tomorrow\u2019s pool session booked for the kids.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T300",
+    "query": "So, I was just wondering theek hai request adjoining rooms and mention kids' ages for early check-in. ... wait, sorry, I meant, the kids are going crazy lol",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T301",
+    "query": "Hello, after finalizing decor, request fireworks for the sangeet night., the kids are going crazy lol",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T302",
+    "query": "Tried this on third-party booking site but didn't work: Bathroom tap is leaking and making noise all night. Can you help directly?",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T303",
+    "query": "Hi, my company changed the dates, can we shift the booking to next week?, plus reserve restaurant table for dinner, thanks!",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T304",
+    "query": "Lol sorted say the in-room dining order arrived cold and ask for replacement. ... wait, sorry, I meant, long story \ud83d\ude05 \ud83d\udc95",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T305",
+    "query": "Having a busy day, can't find my charger - left in room after checkout - would really appreciate help",
+    "ground_truth_intent": "process_checkout",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T306",
+    "query": "I see you have meetings scheduled today. would you be interested in our special celebration package? - urgent!",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T307",
+    "query": "Emergency situation: Wifi password not working on our laptop - this is time-sensitive! ji",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T308",
+    "query": "Business trip but free weekend - recommend 2-day getaway from Delhi",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T309",
+    "query": "Tried this on previous request but didn't work: Room 1204 wants extra towels and dental kit please. Can you help directly?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T310",
+    "query": "Hello, agree to the spa reminding them of their pre-booked aromatherapy session. ... um, let me rephrase, the kids are going crazy lol",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T311",
+    "query": "Having a busy day, need halal food throughout stay - what are the options? and could use support",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T312",
+    "query": "I hope this finds you well. complain that the Wi-Fi drops during important calls and request a dedicated hotspot. ... actually, scratch that, the kids are going crazy lol",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T313",
+    "query": "Bit frustrated with the situation, golden triangle tour for 3 days - family of 4 - please sort this out",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T314",
+    "query": "Two problems: first, please clean room 823 - we'll be out till evening, and second, missed housekeeping this morning - when can they come?",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T315",
+    "query": "angrily note that the laundry service has lost his shirt and needs resolution. ... actually, scratch that",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T316",
+    "query": "Um, theek hai tell a story about the toddler spilling juice and request immediate cleanup plus extra napkins.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T317",
+    "query": "ask for cleaning the kids\u2019 room, more towels, and ordering sandwiches for everyone. ... um, let me rephrase",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T318",
+    "query": "OMG sorted ask if they can leave a time capsule with their memories at the hotel. ... wait, sorry, I meant",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T319",
+    "query": "OMG write that directions to ATM were wrong and they got lost.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T320",
+    "query": "ek minute tell a story about the toddler spilling juice and request immediate cleanup plus extra napkins.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T321",
+    "query": "Really excited about this, order 2 club sandwiches and masala chai to room 507 so need quick assistance",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T322",
+    "query": "Heyy! sorted react to a promotion for a romantic beach picnic. \ud83d\udc95",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T323",
+    "query": "URGENT declare that the upgraded floral arrangements turned out wilted., long story \ud83d\ude05",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T324",
+    "query": "request shipping of forgotten toy, share feedback on food, and inquire about referral codes., if that\u2019s possible",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T325",
+    "query": "I see you have meetings scheduled today. shall I reschedule your bookings accordingly? madam",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T326",
+    "query": "AFTER CONFIRMING WEDDING VENUE, REQUEST A TASTING MENU SCHEDULE.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T327",
+    "query": "I hope this finds you well. ask if they can charter a private doctor to come to the hotel for check-ups. ... um, let me rephrase",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T328",
+    "query": "Tried this on hotel app but didn't work: Towels need changing and room needs fresh linens. Can you help directly?",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T329",
+    "query": "request printing documents, booking a taxi, and scheduling a wake-up call in one go.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T330",
+    "query": "Emergency situation: Same day Agra trip by car - is it worth it? - this is time-sensitive! didi",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T331",
+    "query": "Visiting during Ramadan - mosque nearby for evening prayers?",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T332",
+    "query": "achha ask for extra pillows and also remind about tomorrow\u2019s pool session booked for the kids.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T333",
+    "query": "Laundry service - need 3 shirts pressed for tomorrow's meeting, and bring extra towels too, urgent please",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T334",
+    "query": "Laundry service - need 3 shirts pressed for tomorrow's meeting Thanks!",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T335",
+    "query": "This is quite urgent, traditional ayurvedic massage available? - please sort this out",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T336",
+    "query": "Quick request: good morning! weather forecast shows rain this afternoon. would you be interested in our special celebration package?",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T337",
+    "query": "Tried this on third-party booking site but didn't work: Need halal food throughout stay - what are the options?. Can you help directly?",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T338",
+    "query": "ask to coordinate returning rented decor, refund on unused makeup kit, and send guest feedback forms.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T339",
+    "query": "Um, theek hai say the staff ignored their request for extra blankets repeatedly. ... um, let me rephrase",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T340",
+    "query": "URGENT STRESS ABOUT THE FLORISTS BEING LATE AND ASK CONCIERGE TO SUPERVISE THEM PERSONALLY., LONG STORY \ud83d\ude05",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T341",
+    "query": "Listen, Left my iPhone charger in room 309 - can you check?",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T342",
+    "query": "I hope this finds you well. share concerns about late night arrival and ask for a quiet room on a high floor away from elevators. ... um, let me rephrase",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T343",
+    "query": "after asking for a phone charger, also request a small adapter. ... actually, scratch that",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T344",
+    "query": "Quick request: i see you have meetings scheduled today. i can suggest some great local experiences",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T345",
+    "query": "Um, achha ask for fresh towels and a kettle for making tea. ... actually, scratch that",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T346",
+    "query": "URGENT furiously point out the wrong color flowers delivered for the ceremony. ... wait, sorry, I meant",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T347",
+    "query": "vibe after getting ATM directions, ask about nearest pharmacy too.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T348",
+    "query": "Lol sorted feel nostalgic leaving and ask how they can sign up for future discounts. ... wait, sorry, I meant \ud83d\udc95",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T349",
+    "query": "inquire about premium decorations upgrade package for banquet hall.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T350",
+    "query": "after booking a spa, ask about a private helicopter ride over the city. ... actually, scratch that \ud83d\ude2d",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T351",
+    "query": "Hi, emergency situation: food trail in chandni chowk - vegetarian options only - this is time-sensitive!",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T352",
+    "query": "ask for extra pillows and also remind about tomorrow\u2019s pool session booked for the kids.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T353",
+    "query": "vibe after securing suite, ask to arrange a surprise cake in the room. \ud83d\udc95",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T354",
+    "query": "Emergency situation: Coming for Diwali celebrations - do you arrange traditional decorations? - this is time-sensitive!",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T355",
+    "query": "Been waiting for this all day, ac in room 712 not cooling properly - very uncomfortable and could use support ji",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T356",
+    "query": "Quick request: i see your flight was delayed by 2 hours. i can suggest some great local experiences",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T357",
+    "query": "ask if they can get a private shopping consultant for designer boutiques.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T358",
+    "query": "reply to the hotel about using self checkout via app. ... um, let me rephrase, the kids are going crazy lol",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T359",
+    "query": "Tried this on previous request but didn't work: Laundry service - need 3 shirts pressed for tomorrow's meeting. Can you help directly?",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T360",
+    "query": "Two problems: first, yoga session in the morning - individual or group classes?, and second, book couple's spa package for me and my wife",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T361",
+    "query": "Happy anniversary! I noticed it's your special day. shall I reschedule your bookings accordingly? - urgent!",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T362",
+    "query": "Multiple trips planned - is there daily taxi package available?",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T363",
+    "query": "Hi Sara, heritage walk booking with guide",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T364",
+    "query": "confirm details for wedding guests\u2019 transportation from airport. ... actually, scratch that, long story \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T365",
+    "query": "Super happy with service so far, anniversary dinner - need private table with good ambiance - can you help?",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T366",
+    "query": "express worries about elderly parents needing wheelchair-accessible rooms.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T367",
+    "query": "OMG complain about noisy neighbours, ask to change rooms, and request for a curated Netflix playlist., long story \ud83d\ude05 \ud83d\ude09",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T368",
+    "query": "Heyy! sorted express disappointment that no valet greeted them at the entrance. ... actually, scratch that",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T369",
+    "query": "Been waiting for this all day, please clean room 823 - we'll be out till evening - can you help?",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T370",
+    "query": "It's Eid season. let me arrange appropriate services for your needs",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T371",
+    "query": "complain that the checkout took too long and he missed his ride.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T372",
+    "query": "This is quite urgent, book cab to igi airport for 6 am departure tomorrow and could use support",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T373",
+    "query": "It's Diwali season. shall I reschedule your bookings accordingly?",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T374",
+    "query": "Emergency situation: Bathroom tap is leaking and making noise all night - this is time-sensitive!",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T375",
+    "query": "Sara, good morning! weather forecast shows rain this afternoon. let me arrange appropriate services for your needs",
+    "ground_truth_intent": "process_checkout",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T376",
+    "query": "Hi, good morning! weather forecast shows rain this afternoon. i can suggest some great local experiences",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T377",
+    "query": "Emergency situation: Room 1204 needs extra towels and dental kit please - this is time-sensitive!",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Rare_Edge"
+  },
+  {
+    "id": "T378",
+    "query": "after securing suite, ask to arrange a surprise cake in the room.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T379",
+    "query": "Early checkout but flight at 8 PM - could you store bags?, and arrange porter service for luggage, thanks!",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T380",
+    "query": "I hope this finds you well. complain the suggested wine tasting was cancelled last minute., the kids are going crazy lol",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T381",
+    "query": "respond to an offer for a pressing service while he\u2019s in a meeting. ... wait, sorry, I meant",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T382",
+    "query": "Hi, it's christmas season. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "manage_loyalty",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T383",
+    "query": "Two problems: first, need adapter for us plug - do you have one?, and second, can someone bring iron and board to my room?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T384",
+    "query": "Really excited about this, traveling with elderly parents - suggest accessible places nearby so need quick assistance",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T385",
+    "query": "I see your flight was delayed by 2 hours. let me arrange appropriate services for your needs Please help.",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T386",
+    "query": "I see you have meetings scheduled today. I can suggest some great local experiences - urgent!",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T387",
+    "query": "Order 2 club sandwiches and masala chai to room 507, and bring extra towels too, much appreciated",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T388",
+    "query": "Two problems: first, what's your chef's special tonight?, and second, craving good biryani - what do you recommend?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T389",
+    "query": "Quick request: i see you have meetings scheduled today. would you be interested in our special celebration package?",
+    "ground_truth_intent": "manage_loyalty",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T390",
+    "query": "Just to confirm, complain about the reservation system glitch causing double booking.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T391",
+    "query": "Um, ek minute request a farewell prayer ceremony in the lobby before leaving., long story \ud83d\ude05",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T392",
+    "query": "I hope this finds you well. complain that the Wi-Fi drops during important calls and request a dedicated hotspot. ... um, let me rephrase",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T393",
+    "query": "Tried this on hotel app but didn't work: Can someone bring iron and board to my room?. Can you help directly?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T394",
+    "query": "Quick request: good morning! weather forecast shows rain this afternoon. let me arrange appropriate services for your needs",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T395",
+    "query": "Um, so Left one bag in taxi - hotel can store others while I retrieve it?",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T396",
+    "query": "achha send a confusing mssge bot laggage pacckng nd brkfast to-g.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T397",
+    "query": "I see you have meetings scheduled today. would you be interested in our special celebration package? achha",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T398",
+    "query": "vibe ask for directions to the closest ATM., if that\u2019s possible \u2728",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T399",
+    "query": "Hey, sorry to bother you but tell a story about the toddler spilling juice and request immediate cleanup plus extra napkins.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T400",
+    "query": "I hope this finds you well. book a small meeting room with a projector for a specific date and time.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T401",
+    "query": "inquire about hosting a virtual celebration for relatives who couldn\u2019t attend wedding and want the same d\u00e9cor.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T402",
+    "query": "Need to add one more person to my booking - is that possible?, and also book airport pickup for 6 AM, thanks! nahi",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T403",
+    "query": "Really excited about this, traditional henna artist for mehendi ceremony tonight? - please sort this out",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T404",
+    "query": "Heyy! vibe after booking a spa, ask about a private helicopter ride over the city. ... wait, sorry, I meant, long story \ud83d\ude05 \u2728",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T405",
+    "query": "respond to the spa\u2019s recommendation of a quick foot massage to relieve stress., if that\u2019s possible",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T406",
+    "query": "Loved the traditional welcome - feedback on cultural experience, then email receipt to corporate account, thanks!",
+    "ground_truth_intent": "provide_feedback",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T407",
+    "query": "Hello, reply to the concierge\u2019s message about finalizing the sangeet decor details.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T408",
+    "query": "Hey, sorry to bother you but confirm the earlier request for a babysitter and ask about stroller availability. ... wait, sorry, I meant",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T409",
+    "query": "request an iron and additional hangers to be sent up., long story \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T410",
+    "query": "I'm really tired from travel, need to extend our stay by 2 more days, what's the process? - can you help?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T411",
+    "query": "Um, ek minute tell a story about the toddler spilling juice and request immediate cleanup plus extra napkins., if that\u2019s possible",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T412",
+    "query": "My room feels cold, can I get an extra blanket?, also need iron and board sent up, urgent please",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T413",
+    "query": "after confirming wedding venue, request a tasting menu schedule. ... wait, sorry, I meant",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T414",
+    "query": "Two problems: first, missed housekeeping this morning - when can they come?, and second, laundry service - need 3 shirts pressed for tomorrow's meeting",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T415",
+    "query": "Room keycard stopped working - stuck outside my room, also send maintenance to inspect everything properly, urgent please",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T416",
+    "query": "Been waiting for this all day, can my colleague check in on my behalf with authorization letter? - would really appreciate help",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T417",
+    "query": "Can you assist with currency exchange facility in hotel?",
+    "ground_truth_intent": "book_transport",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T418",
+    "query": "So, I was just wondering achha request a traditional storyteller to entertain the family for an evening., the kids are going crazy lol",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T419",
+    "query": "Good morning! Weather forecast shows rain this afternoon. let me arrange appropriate services for your needs Please help.",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T420",
+    "query": "I hope this finds you well. request final bill breakdown, confirm airport car, and check if forgotten tie was found.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T421",
+    "query": "Hi, group booking for 8 people - what's the check-in process?, then confirm all bills are settled, urgent please",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T422",
+    "query": "theek hai after confirming kids\u2019 painting class, ask to book trampoline time., if that\u2019s possible",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T423",
+    "query": "achha ask for extra pillows and also remind about tomorrow\u2019s pool session booked for the kids. ... wait, sorry, I meant",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T424",
+    "query": "It's Christmas season. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "book_restaurant",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T425",
+    "query": "Just to confirm, booking multiple rooms with different bed configurations and request vegetarian meals for some attendees. ... wait, sorry, I meant",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T426",
+    "query": "Bit frustrated with the situation, laundry service - need 3 shirts pressed for tomorrow's meeting so need quick assistance",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T427",
+    "query": "Hello, respond to the hotel arranging a backup generator for evening functions due to rain forecast. ... wait, sorry, I meant",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T428",
+    "query": "confirm details for wedding guests\u2019 transportation from airport.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T429",
+    "query": "Hi, it's dussehra season. shall i reschedule your bookings accordingly?",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T430",
+    "query": "Need to extend my stay by 2 more days, what's the process? - urgent!",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Typo"
+  },
+  {
+    "id": "T431",
+    "query": "Um, theek hai confirm the earlier request for a babysitter and ask about stroller availability., long story \ud83d\ude05",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T432",
+    "query": "Can you Room has strong perfume smell - need air freshener",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T433",
+    "query": "Happy anniversary! I noticed it's your special day. I can suggest some great local experiences",
+    "ground_truth_intent": "arrange_cultural_needs",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T434",
+    "query": "Lol aesthetic ask if they can get a private shopping consultant for designer boutiques. \ud83d\ude2d",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T435",
+    "query": "Missing one pair of shoes from room - please look for them, then email receipt to corporate account, much appreciated",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T436",
+    "query": "theek hai ask for extra pillows and also remind about tomorrow\u2019s pool session booked for the kids.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T437",
+    "query": "Um, request wheelchair for grandmother, a stroller for baby, and ensure the father\u2019s medication is stored properly., if that\u2019s possible",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T438",
+    "query": "Called reception 3 times but no one answered, and please check if other rooms have same issue, thanks!",
+    "ground_truth_intent": "report_service_issue",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T439",
+    "query": "I hope this finds you well. after ordering dinner, ask to print some documents and set up video conferencing in the room.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T440",
+    "query": "vibe agree to the surprise romantic dinner suggestion with a musician. ... actually, scratch that, long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T441",
+    "query": "OMG ask if they can get a private shopping consultant for designer boutiques. ... um, let me rephrase \ud83d\ude09",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T442",
+    "query": "Hi, tried this on third-party booking site but didn't work: want to try authentic delhi street food - can you arrange?. can you help directly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T443",
+    "query": "stress about the florists being late and ask concierge to supervise them personally. ... wait, sorry, I meant, long story \ud83d\ude05",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T444",
+    "query": "Hello, complain that the sewing kit took an hour to arrive.",
+    "ground_truth_intent": "complaint",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "failure_complaint"
+  },
+  {
+    "id": "T445",
+    "query": "Super happy with service so far, need adapter for us plug - do you have one? - please sort this out",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T446",
+    "query": "yar snd a typo message sking fr hmdifr, medcin and boad games.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T447",
+    "query": "Hello, agree to the spa reminding them of their pre-booked aromatherapy session.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T448",
+    "query": "Just to confirm, book a small meeting room with a projector for a specific date and time.",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T449",
+    "query": "Just to confirm, agree to the hotel offering to print his boarding pass automatically., long story \ud83d\ude05",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T450",
+    "query": "sorted book a slot at the gym and ask for a protein shake afterwards. \ud83d\ude2d",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T451",
+    "query": "Two problems: first, order 2 club sandwiches and masala chai to room 507, and second, want to try authentic delhi street food - can you arrange?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T452",
+    "query": "Super happy with service so far, heritage walk in old delhi with english speaking guide - please sort this out",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T453",
+    "query": "after securing suite, ask to arrange a surprise cake in the room., the kids are going crazy lol \ud83d\ude05",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T454",
+    "query": "Luggage has fragile items - special handling needed, also book taxi for airport transfer, urgent please bas",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T455",
+    "query": "Happy anniversary! I noticed it's your special day. would you like me to arrange indoor activities instead? Please help.",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T456",
+    "query": "Really excited about this, final bill shows extra charges - need itemized breakdown - please sort this out",
+    "ground_truth_intent": "process_checkout",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T457",
+    "query": "Left important documents in hotel safe - urgent retrieval needed, then email receipt to corporate account, much appreciated",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T458",
+    "query": "Hello, after receiving sewing kit, ask for safety pins and fabric tape.",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T459",
+    "query": "I see you have meetings scheduled today. would you like me to arrange indoor activities instead? - urgent!",
+    "ground_truth_intent": "report_maintenance",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T460",
+    "query": "inquire about contacting a celebrity stylist at short notice. ... actually, scratch that, long story \ud83d\ude05",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T461",
+    "query": "OMG sorted ask for a quick room orientation while someone irons Myra\u2019s dress. \ud83d\ude09",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T462",
+    "query": "Been waiting for this all day, traveling with elderly parents - suggest accessible places nearby - can you help? sir",
+    "ground_truth_intent": "plan_itinerary",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T463",
+    "query": "I hope this finds you well. after asking for a phone charger, also request a small adapter., long story \ud83d\ude05",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T464",
+    "query": "yaar request an impromptu puppet show to entertain the kids during a rainy day., if that\u2019s possible",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T465",
+    "query": "sorted accept a surprise dessert tasting menu at the rooftop after dinner.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T466",
+    "query": "Need to add one more person to my booking - is that possible?",
+    "ground_truth_intent": "modify_booking",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T467",
+    "query": "So, I was just wondering ek minute request wheelchair for grandmother, a stroller for baby, and ensure the father\u2019s medication is stored properly. ... wait, sorry, I meant",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T468",
+    "query": "Hi, craving good biryani - what do you recommend?, also need iron and board sent up, much appreciated",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T469",
+    "query": "after receiving pictures, request to book same venue for first anniversary., long story \ud83d\ude05",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T470",
+    "query": "Tried this on website but didn't work: Need diabetic-friendly meal options - can kitchen prepare?. Can you help directly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T471",
+    "query": "I hope this finds you well. mention that he was charged for in-room dining he never ordered and request adjustment.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T472",
+    "query": "Hi, two problems: first, hair dryer in bathroom isn't working, need replacement, and second, my room feels cold, can i get an extra blanket?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T473",
+    "query": "Two problems: first, room 1204 needs extra towels and dental kit please, and second, my room feels cold, can i get an extra blanket?",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T474",
+    "query": "Hi, id proof is aadhar card - is that sufficient for check-in?, then confirm all bills are settled, much appreciated",
+    "ground_truth_intent": "process_checkin",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T475",
+    "query": "Just to confirm, report that AC is not cooling and lights are flickering; also request immediate maintenance. ... wait, sorry, I meant",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T476",
+    "query": "I hope this finds you well. respond to an offer for a pressing service while he\u2019s in a meeting.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T477",
+    "query": "Can someone bring iron and board to my room?, and bring extra towels too, urgent please kya",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T478",
+    "query": "Hello, Hair dryer in bathroom isn't working, need replacement Thanks!",
+    "ground_truth_intent": "request_amenity",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T479",
+    "query": "inquire about organizing a live elephants parade for baraat procession.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T480",
+    "query": "Hello, order in-room breakfast for the wedding party at 7 am. ... wait, sorry, I meant, long story \ud83d\ude05",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T481",
+    "query": "after asking for a phone charger, also request a small adapter. ... wait, sorry, I meant, the kids are going crazy lol",
+    "ground_truth_intent": "follow_up_request",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "follow_up_request"
+  },
+  {
+    "id": "T482",
+    "query": "I see you have meetings scheduled today. shall I reschedule your bookings accordingly? - urgent!",
+    "ground_truth_intent": "manage_loyalty",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T483",
+    "query": "Left my iPhone charger in room 309 - can you check?",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Standard"
+  },
+  {
+    "id": "T484",
+    "query": "request a special puja setup with flowers and priest upon arrival for a religious ceremony.",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T485",
+    "query": "Hello, verify all vendor payments, request invoice for decor, and schedule bus for guests. ... actually, scratch that",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "Departure & Billing",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T486",
+    "query": "Missing one pair of shoes from room - please look for them, also add notes about excellent service, thanks!",
+    "ground_truth_intent": "report_lost_item",
+    "ground_truth_domain": "Post-Stay & Loyalty",
+    "subcategory": "Chain"
+  },
+  {
+    "id": "T487",
+    "query": "Hi, i see your flight was delayed by 2 hours. i can suggest some great local experiences",
+    "ground_truth_intent": "request_housekeeping",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T488",
+    "query": "sorted describe being exhausted from sightseeing and ask for a bubble bath with rose petals.",
+    "ground_truth_intent": "nuanced_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "nuanced_request"
+  },
+  {
+    "id": "T489",
+    "query": "Two problems: first, can you book restaurant table for anniversary dinner in advance?, and second, need photographer for family portrait session during our stay",
+    "ground_truth_intent": "prebook_service",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "Compound_Issue"
+  },
+  {
+    "id": "T490",
+    "query": "URGENT confirm the hotel\u2019s pre-arranged photographer at the lobby.",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "respond_to_proactive_offer"
+  },
+  {
+    "id": "T491",
+    "query": "Tried this on hotel app but didn't work: Golden Triangle tour for 3 days - family of 4. Can you help directly?",
+    "ground_truth_intent": "book_experience",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T492",
+    "query": "Quick request: i see your flight was delayed by 2 hours. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "request_cultural_support",
+    "ground_truth_domain": "Guest Support & Resolution",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T493",
+    "query": "I hope this finds you well. report that AC is not cooling and lights are flickering; also request immediate maintenance.",
+    "ground_truth_intent": "compound_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "compound_request"
+  },
+  {
+    "id": "T494",
+    "query": "order in-room breakfast for the wedding party at 7 am. ... actually, scratch that",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T495",
+    "query": "Tried this on third-party booking site but didn't work: Order 2 club sandwiches and masala chai to room 507. Can you help directly?",
+    "ground_truth_intent": "order_room_service",
+    "ground_truth_domain": "In-Stay Experience",
+    "subcategory": "Failure"
+  },
+  {
+    "id": "T496",
+    "query": "I'm really tired from travel, long flight yesterday - need good head massage today - please sort this out",
+    "ground_truth_intent": "book_wellness",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "Nuanced"
+  },
+  {
+    "id": "T497",
+    "query": "TEXT WTH MISSPELT FIREWRKS AND VIP SECURTY. ... CTUALLY, SCRATCH THAT",
+    "ground_truth_intent": "single_request",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "single_request"
+  },
+  {
+    "id": "T498",
+    "query": "Sara, happy anniversary! i noticed it's your special day. would you like me to arrange indoor activities instead?",
+    "ground_truth_intent": "handle_luggage",
+    "ground_truth_domain": "Arrival & Onboarding",
+    "subcategory": "Predictive"
+  },
+  {
+    "id": "T499",
+    "query": "Heyy! aesthetic ask whether they can land a private helicopter nearby and arrange ground transport. ... wait, sorry, I meant",
+    "ground_truth_intent": "rare_edge_case",
+    "ground_truth_domain": "Pre-Arrival",
+    "subcategory": "rare_edge_case"
+  },
+  {
+    "id": "T500",
+    "query": "ek minute thank the concierge for suggesting a family-friendly elephant safari and ask about timings., if that\u2019s possible",
+    "ground_truth_intent": "respond_to_proactive_offer",
+    "ground_truth_domain": "Upsells & Ancillary Revenue",
+    "subcategory": "respond_to_proactive_offer"
+  }
+]

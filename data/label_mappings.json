@@ -1,0 +1,61 @@
+{
+  "all_intents": [
+    "arrange_cultural_needs",
+    "book_experience",
+    "book_restaurant",
+    "book_transport",
+    "book_wellness",
+    "complaint",
+    "compound_request",
+    "follow_up_request",
+    "handle_luggage",
+    "manage_loyalty",
+    "modify_booking",
+    "nuanced_request",
+    "order_room_service",
+    "plan_itinerary",
+    "prebook_service",
+    "process_checkin",
+    "process_checkout",
+    "provide_feedback",
+    "rare_edge_case",
+    "report_lost_item",
+    "report_maintenance",
+    "report_service_issue",
+    "request_amenity",
+    "request_cultural_support",
+    "request_housekeeping",
+    "respond_to_proactive_offer",
+    "single_request"
+  ],
+  "all_domains": [
+    "Pre-Arrival",
+    "Arrival & Onboarding",
+    "In-Stay Experience",
+    "Upsells & Ancillary Revenue",
+    "Guest Support & Resolution",
+    "Departure & Billing",
+    "Post-Stay & Loyalty"
+  ],
+  "domain_distribution": {
+    "Pre-Arrival": 525,
+    "In-Stay Experience": 437,
+    "Upsells & Ancillary Revenue": 123,
+    "Arrival & Onboarding": 109,
+    "Departure & Billing": 107,
+    "Guest Support & Resolution": 94,
+    "Post-Stay & Loyalty": 92
+  },
+  "actual_distribution": {
+    "In-Stay Experience": 606,
+    "Pre-Arrival": 406,
+    "Upsells & Ancillary Revenue": 305,
+    "Guest Support & Resolution": 303,
+    "Arrival & Onboarding": 183,
+    "Post-Stay & Loyalty": 137,
+    "Departure & Billing": 60
+  },
+  "total_samples": 1987,
+  "train_samples": 1500,
+  "test_samples": 500
+}

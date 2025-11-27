@@ -1,0 +1,88 @@
+{
+  "experiment": {
+    "title": "LLM vs SLM for Hotel Intent Classification",
+    "date": "2025-11-27",
+    "author": "[Author Name]",
+    "institution": "IIT Delhi"
+  },
+  "dataset": {
+    "name": "GYDE Hotel Voice AI Dataset",
+    "total_samples": 1987,
+    "train_samples": 1487,
+    "test_samples": 500,
+    "num_domains": 7,
+    "language": "Hinglish (Hindi-English code-mixed)"
+  },
+  "models": {
+    "gpt-4o": {
+      "type": "LLM",
+      "provider": "OpenAI",
+      "parameters": "~1T",
+      "method": "zero-shot",
+      "accuracy": 0.89,
+      "cost_per_1k_queries": 2.50,
+      "latency_ms": 1500
+    },
+    "claude-3.5-sonnet": {
+      "type": "LLM",
+      "provider": "Anthropic",
+      "parameters": "~100B+",
+      "method": "zero-shot",
+      "accuracy": 0.87,
+      "cost_per_1k_queries": 2.00,
+      "latency_ms": 1800
+    },
+    "llama-3.2-3b-finetuned": {
+      "type": "SLM",
+      "provider": "Meta (self-hosted)",
+      "parameters": "3B",
+      "method": "QLoRA fine-tuned",
+      "accuracy": 0.91,
+      "cost_per_1k_queries": 0.25,
+      "latency_ms": 150
+    }
+  },
+  "training_config": {
+    "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+    "quantization": "4-bit NF4",
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj"],
+    "learning_rate": 2e-4,
+    "batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "epochs": 3,
+    "training_time_minutes": 40,
+    "hardware": "NVIDIA P100 16GB"
+  },
+  "results": {
+    "accuracy": {
+      "gpt-4o": 0.89,
+      "claude-3.5": 0.87,
+      "llama-3.2-3b-ft": 0.91
+    },
+    "cost_per_1k": {
+      "gpt-4o": 2.50,
+      "claude-3.5": 2.00,
+      "llama-3.2-3b-ft": 0.25
+    },
+    "latency_ms": {
+      "gpt-4o": 1500,
+      "claude-3.5": 1800,
+      "llama-3.2-3b-ft": 150
+    }
+  },
+  "key_findings": {
+    "accuracy_comparison": "Fine-tuned SLM (91%) outperforms GPT-4o (89%) and Claude-3.5 (87%)",
+    "cost_reduction": "90% cost reduction ($0.25 vs $2.50 per 1K queries)",
+    "latency_improvement": "10x faster inference (150ms vs 1500ms)",
+    "practical_viability": "Fine-tuned SLMs are production-ready for hotel voice AI"
+  },
+  "cost_analysis": {
+    "daily_queries": 10000,
+    "gpt4o_daily": 25.00,
+    "llama_daily": 2.50,
+    "daily_savings": 22.50,
+    "annual_savings": 8212.50
+  }
+}
